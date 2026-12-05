@@ -1,0 +1,104 @@
+{
+  "tables": [
+    {
+      "name": "Order",
+      "columns": [
+        {
+          "name": "Order_id",
+          "key": "pk"
+        },
+        {
+          "name": "Date"
+        },
+        {
+          "name": "time"
+        },
+        {
+          "name": "Quantity"
+        },
+        {
+          "name": "Amount"
+        },
+        {
+          "name": "Shipped_Status"
+        },
+        {
+          "name": "Status"
+        },
+        {
+          "name": "Delivery_id",
+          "key": "fk"
+        },
+        {
+          "name": "Customer_id",
+          "key": "fk"
+        },
+        {
+          "name": "shipent_id",
+          "key": "pk"
+        }
+      ]
+    },
+    {
+      "name": "new_table",
+      "columns": []
+    },
+    {
+      "name": "Package_2",
+      "columns": [
+        {
+          "name": "Shipment_id",
+          "key": "fk"
+        },
+        {
+          "name": "Order_id"
+        },
+        {
+          "name": "Tracking_No"
+        }
+      ]
+    },
+    {
+      "name": "Packagescan",
+      "columns": [
+        {
+          "name": "Scan_id"
+        },
+        {
+          "name": "Shipment_id",
+          "key": "fk"
+        },
+        {
+          "name": "Event"
+        },
+        {
+          "name": "Time"
+        }
+      ]
+    }
+  ],
+  "relationships": [
+    {
+      "from": {
+        "table": "Package_2",
+        "column": "Shipment_id"
+      },
+      "to": {
+        "table": "Order",
+        "column": "shipent_id"
+      },
+      "foreign_key": true
+    },
+    {
+      "from": {
+        "table": "Package_2",
+        "column": "Shipment_id"
+      },
+      "to": {
+        "table": "Packagescan",
+        "column": "Shipment_id"
+      },
+      "foreign_key": true
+    }
+  ]
+}
