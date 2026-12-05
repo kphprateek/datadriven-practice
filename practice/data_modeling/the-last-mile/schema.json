@@ -62,7 +62,8 @@
       "name": "Packagescan",
       "columns": [
         {
-          "name": "Scan_id"
+          "name": "Scan_id",
+          "key": "pk"
         },
         {
           "name": "Shipment_id",

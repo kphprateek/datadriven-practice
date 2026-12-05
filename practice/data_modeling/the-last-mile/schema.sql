@@ -25,7 +25,8 @@ CREATE TABLE Packagescan (
     Scan_id TEXT,  /* no type on the canvas */
     Shipment_id TEXT,  /* no type on the canvas */
     Event TEXT,  /* no type on the canvas */
-    Time TEXT  /* no type on the canvas */
+    Time TEXT,  /* no type on the canvas */
+    PRIMARY KEY (Scan_id)
 );
 
 ALTER TABLE Package_2

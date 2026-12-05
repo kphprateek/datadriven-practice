@@ -37,7 +37,7 @@ erDiagram
         unspecified Tracking_No
     }
     Packagescan {
-        unspecified Scan_id
+        unspecified Scan_id PK
         unspecified Shipment_id FK
         unspecified Event
         unspecified Time
