@@ -1,0 +1,147 @@
+{
+  "tables": [
+    {
+      "name": "customer",
+      "columns": [
+        {
+          "name": "Customer_id",
+          "key": "pk"
+        },
+        {
+          "name": "Name"
+        },
+        {
+          "name": "Contact_info"
+        },
+        {
+          "name": "address"
+        },
+        {
+          "name": "SignedIn"
+        }
+      ]
+    },
+    {
+      "name": "Product",
+      "columns": [
+        {
+          "name": "Product_id",
+          "key": "pk"
+        },
+        {
+          "name": "Customer_id",
+          "key": "fk"
+        },
+        {
+          "name": "Quantity"
+        },
+        {
+          "name": "Price"
+        },
+        {
+          "name": "Catelog"
+        },
+        {
+          "name": "Seller_id",
+          "key": "fk"
+        }
+      ]
+    },
+    {
+      "name": "Seller",
+      "columns": [
+        {
+          "name": "Seller_id",
+          "key": "pk"
+        },
+        {
+          "name": "Product_id",
+          "key": "fk"
+        },
+        {
+          "name": "Stock"
+        }
+      ]
+    },
+    {
+      "name": "Order",
+      "columns": [
+        {
+          "name": "Order_id",
+          "key": "pk"
+        },
+        {
+          "name": "Location"
+        },
+        {
+          "name": "Region"
+        },
+        {
+          "name": "TImePlaced"
+        },
+        {
+          "name": "Customer_id",
+          "key": "fk"
+        }
+      ]
+    },
+    {
+      "name": "Sale",
+      "columns": [
+        {
+          "name": "Order_id",
+          "key": "fk"
+        },
+        {
+          "name": "Amoount"
+        }
+      ]
+    }
+  ],
+  "relationships": [
+    {
+      "from": {
+        "table": "customer",
+        "column": "Customer_id"
+      },
+      "to": {
+        "table": "Order",
+        "column": "Order_id"
+      },
+      "foreign_key": true
+    },
+    {
+      "from": {
+        "table": "Product",
+        "column": "Customer_id"
+      },
+      "to": {
+        "table": "customer",
+        "column": "Customer_id"
+      },
+      "foreign_key": true
+    },
+    {
+      "from": {
+        "table": "Product",
+        "column": "Seller_id"
+      },
+      "to": {
+        "table": "Seller",
+        "column": "Seller_id"
+      },
+      "foreign_key": true
+    },
+    {
+      "from": {
+        "table": "Sale",
+        "column": "Order_id"
+      },
+      "to": {
+        "table": "Order",
+        "column": "Order_id"
+      },
+      "foreign_key": true
+    }
+  ]
+}
