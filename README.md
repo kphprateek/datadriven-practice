@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/neat_triton_4498), committ
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [The Long Run](./practice/python/the-long-run) | Python | Medium | 2026-12-12 |
 | [Down the Line](./practice/python/down-the-line) | Python | Medium | 2026-12-12 |
 | [Top Services by Uptime](./practice/sql/top-services-by-uptime) | SQL | Medium | 2026-12-12 |
 | [The Heavy Hitters](./practice/sql/the-heavy-hitters) | SQL | Medium | 2026-12-12 |
