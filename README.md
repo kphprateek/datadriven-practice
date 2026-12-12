@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/neat_triton_4498), committ
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Top Services by Uptime](./practice/sql/top-services-by-uptime) | SQL | Medium | 2026-12-12 |
 | [The Heavy Hitters](./practice/sql/the-heavy-hitters) | SQL | Medium | 2026-12-12 |
 | [Two Names on the Ledger](./practice/sql/two-names-on-the-ledger) | SQL | Medium | 2026-12-12 |
 | [Third Highest Spender](./practice/sql/third-highest-spender) | SQL | Medium | 2026-12-12 |
