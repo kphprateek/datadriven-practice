@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/neat_triton_4498), committ
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Two Names on the Ledger](./practice/sql/two-names-on-the-ledger) | SQL | Medium | 2026-12-12 |
 | [Third Highest Spender](./practice/sql/third-highest-spender) | SQL | Medium | 2026-12-12 |
 | [Carrying Forward](./practice/python/carrying-forward) | Python | Easy | 2026-12-12 |
 | [Batch Records](./practice/python/batch-records) | Python | Easy | 2026-12-11 |
