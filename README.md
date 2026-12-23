@@ -17,7 +17,7 @@ Scored work from [DataDriven](https://datadriven.io/u/neat_triton_4498), committ
 | [Saving From Scratch](./practice/python/saving-from-scratch) | Python | Easy | 2026-12-12 |
 | [The Last Few](./practice/python/the-last-few) | Python | Easy | 2026-12-11 |
 | [All Told](./practice/python/all-told) | Python | Easy | 2026-12-11 |
-| [Against the Grain](./practice/python/against-the-grain) | Python | Medium | 2026-12-11 |
+| [Turning the Tables](./practice/python/turning-the-tables) | Python | Medium | 2026-12-11 |
 | [Both Ways](./practice/sql/both-ways) | SQL | Medium | 2026-12-11 |
 | [The Sales Architecture](./practice/data_modeling/the-sales-architecture) | Data Modeling | Easy | 2026-12-05 |
 | [The Last Mile](./practice/data_modeling/the-last-mile) | Data Modeling | Easy | 2026-12-05 |
