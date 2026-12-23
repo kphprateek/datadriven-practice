@@ -13,7 +13,7 @@ Scored work from [DataDriven](https://datadriven.io/u/neat_triton_4498), committ
 | [Top Services by Uptime](./practice/sql/top-services-by-uptime) | SQL | Medium | 2026-12-12 |
 | [The Heavy Hitters](./practice/sql/the-heavy-hitters) | SQL | Medium | 2026-12-12 |
 | [Two Names on the Ledger](./practice/sql/two-names-on-the-ledger) | SQL | Medium | 2026-12-12 |
-| [Third Highest Spender](./practice/sql/third-highest-spender) | SQL | Medium | 2026-12-12 |
+| [Going for Bronze](./practice/sql/going-for-bronze) | SQL | Medium | 2026-12-12 |
 | [Saving From Scratch](./practice/python/saving-from-scratch) | Python | Easy | 2026-12-12 |
 | [The Last Few](./practice/python/the-last-few) | Python | Easy | 2026-12-11 |
 | [All Told](./practice/python/all-told) | Python | Easy | 2026-12-11 |
