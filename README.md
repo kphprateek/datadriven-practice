@@ -19,7 +19,7 @@ Scored work from [DataDriven](https://datadriven.io/u/neat_triton_4498), committ
 | [All Told](./practice/python/all-told) | Python | Easy | 2026-12-11 |
 | [Turning the Tables](./practice/python/turning-the-tables) | Python | Medium | 2026-12-11 |
 | [Both Ways](./practice/sql/both-ways) | SQL | Medium | 2026-12-11 |
-| [The Sales Architecture](./practice/data_modeling/the-sales-architecture) | Data Modeling | Easy | 2026-12-05 |
+| [Where the Money Came From](./practice/data_modeling/where-the-money-came-from) | Data Modeling | Easy | 2026-12-05 |
 | [The Last Mile](./practice/data_modeling/the-last-mile) | Data Modeling | Easy | 2026-12-05 |
 | [The Firehose](./practice/python/the-firehose) | Python | Hard | 2026-09-19 |
 
